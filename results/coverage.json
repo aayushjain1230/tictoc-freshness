@@ -1,0 +1,30 @@
+{
+  "train": {
+    "raw": {
+      "n": 3630,
+      "below_600_max": 363.0,
+      "at_least_600_min": 3603.0,
+      "between_600_inclusive_and_3600_exclusive": 0
+    },
+    "retained": {
+      "n": 1947,
+      "below_600_max": 363.0,
+      "at_least_600_min": 3603.0,
+      "between_600_inclusive_and_3600_exclusive": 0
+    }
+  },
+  "test": {
+    "raw": {
+      "n": 1962,
+      "below_600_max": 349.0,
+      "at_least_600_min": 3603.0,
+      "between_600_inclusive_and_3600_exclusive": 0
+    },
+    "retained": {
+      "n": 1069,
+      "below_600_max": 349.0,
+      "at_least_600_min": 3603.0,
+      "between_600_inclusive_and_3600_exclusive": 0
+    }
+  }
+}
